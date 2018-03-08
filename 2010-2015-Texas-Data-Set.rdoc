@@ -1,0 +1,13 @@
+Google Drive link to 2010-2015 Data sets
+https://drive.google.com/open?id=1UpmX_0vT8djg_UK8A7_u7p3ueKFh8WJ6
+
+Contains the following set of data:
+- Full yearly dataset (individually zipped for each year)
+- Dataset for that year, filtered only for speeding violation (individually zipped for each year)
+
+
+Each are labeled accordingly based on their data: 
+* FullTexasDataset201x.zip
+* tx201xSpeeding.csv.zip
+
+Further summary breakdown for each dataset in Word document (by year, total rows, file size, and unique values in violations column)
